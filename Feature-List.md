@@ -3,39 +3,38 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## 1. New Account Creation
 - Users can sign up, log in, and log out.
-- _Users can use a demo log in to try the site ?_
+- Users can use a demo log in to try the site.
 - Users can **not** use certain features without logging in (like create stories or clap for stories). 
 - Logged in Users are directed to their feed page, which displays stories from their followed interested/users. 
 - Logged out Users are directed to a page displaying trending stories. 
 
 ## 2. All Things Stories
-- Users can create new stories, including:
+- Logged in Users can create new stories, including:
   - title / title images
   - author
   - genre
   - body of text
     - (optional) different media files
-- Users can edit their own stories.
-- Users can delete their own stories. 
+- Logged in Users can edit their own stories.
+- Logged in Users can delete their own stories. 
+- All Users can view stories.
 
 ## 3. Commenting on Stories
 - Logged in Users can post comments, or in a comment thread, on a story
 - Logged in Users can edit and delete their own comments.
-- All users can view comments on stories.
+- All Users can view comments on stories.
 
 ## 4. Follows and Feed
 - Logged in Users can follow / unfollow other users.
 - Followed Users' stories will be displayed on the Logged in Users landing page, a feed. 
-- Logged in Users will have a curated feed of stories from users they follow.
+- Logged in Users will have a curated feed of stories from users they follow and trending stories.
+  - Sort stories by most recent, most likes, trending, people you follow (filters). 
 - All Users will see trending stories on landing page.
 
 ## 5. Claps 
 - Logged in Users can clap / unclap on stories
 - Logged in Users can remove their own claps from stories
 - All Users can see how many users have clapped a story.
-
-### Claps on Comments
-- _?_
 
 ## 6. Production README
 - Brief explanation of what the app is and does.
@@ -46,8 +45,6 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 - Discussion of two features that show off the team's technical abilities.
 - Discussion of both challenges faced and the way the team solved them. 
 - Code snippets to highlight the best code. 
-
-
 
 # Bonus Features
 
@@ -60,3 +57,6 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 - Logged in Users can save / unsave stories to a bookmark.
 - Logged in Users can view their saved stories. 
 - Logged in Users can rename their saved bookmark. 
+
+## Claps on Comments
+- Logged in Users can clap / unclap on stories.
