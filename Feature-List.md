@@ -1,9 +1,22 @@
 # MVP List
 _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover experiences from different restaurants. 
 
-## 1. New Account Creation, Log in, Log out, and Guest/Demo log in
+## 1. New Account Creation
+- Users can sign up, log in, and log out.
+_- Users can use a demo log in to try the site ?_
+- Users can **not** use certain features without logging in (like create stories or clap for stories). 
+- Logged in Users are directed to their feed page, which displays stories from their followed interested/users. 
+- Logged out Users are directed to a page displaying trending stories. 
 
 ## 2. Create New Stories
+- Users can create new stories, including:
+  - title / title images
+  - author
+  - genre
+  - body of text
+    - (optional) different media files
+- Users can edit their own stories.
+- Users can delete their own stories. 
 
 ## 3. Commenting on Stories
 
@@ -21,4 +34,5 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 ## Topics / Categories / Tags
 
 ## Bookmarks
+
 
