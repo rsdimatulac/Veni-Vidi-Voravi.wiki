@@ -3,7 +3,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## 1. New Account Creation
 - Users can sign up, log in, and log out.
-_- Users can use a demo log in to try the site ?_
+- _Users can use a demo log in to try the site ?_
 - Users can **not** use certain features without logging in (like create stories or clap for stories). 
 - Logged in Users are directed to their feed page, which displays stories from their followed interested/users. 
 - Logged out Users are directed to a page displaying trending stories. 
@@ -35,4 +35,10 @@ _- Users can use a demo log in to try the site ?_
 
 ## Bookmarks
 
+
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+**Bold**
 
