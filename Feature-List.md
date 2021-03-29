@@ -8,7 +8,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 - Logged in Users are directed to their feed page, which displays stories from their followed interested/users. 
 - Logged out Users are directed to a page displaying trending stories. 
 
-## 2. All Things Stories
+## 2. Stories
 - Logged in Users can create new stories, including:
   - title / title images
   - author
