@@ -27,8 +27,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 ## 4. Follows and Feed
 - Logged in Users can follow / unfollow other users.
 - Followed Users' stories will be displayed on the Logged in Users landing page, a feed. 
-- Logged in Users will have a curated feed of stories from users they follow and trending stories.
-  - Sort stories by most recent, most likes, trending, people you follow (filters). 
+- Logged in Users will have a curated feed of most liked stories. 
 - All Users will see trending stories on landing page.
 
 ## 5. Claps 
@@ -51,7 +50,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 ## Topics / Categories / Tags
 - Any Users can navigate stories based off topics and categories.
 - Logged in Users can add / remove tags to their own stories, adding / removing them to the appropriate topic / category.
-- Logged in Users can search by topics / category / tags.  
+- Logged in Users can search by stories by topics / category / tags.  
 
 ## Bookmarks
 - Logged in Users can save / unsave stories to a bookmark.
@@ -60,3 +59,6 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## Claps on Comments
 - Logged in Users can clap / unclap on stories.
+
+# Filtering Stories
+- Logged in Users can sort their landing page by most recent, most likes, trending, people they follow. 
