@@ -30,3 +30,45 @@
   - While on any page of the site:
     - I can log out of my account and be redirected to register / sign in page. 
     - So that I can easily log out to keep my information secure.
+
+# All Things Stories 
+### Creating Stories
+- As a logged in user, I want to be able to create a new story.
+  - When I'm on `/new-story` page:
+    - I can write and submit a new Story, displayed as a form with:
+      - title / title image
+      - author
+      - body of text
+        - (optional) different media files
+    - So that I can share my restaurant experiences with friends.
+
+### Reading Stories
+- As a logged in user, I want to be able to view/read story
+
+### Editing Stories
+
+### Deleting Stories
+
+### Clapping on Stories
+
+
+
+
+
+
+
+# All Things Comments
+
+### Creating Comments
+
+### Reading Comments
+
+### Editing Comments
+
+### Deleting Comments
+
+
+
+# All Things Users
+
+ 
