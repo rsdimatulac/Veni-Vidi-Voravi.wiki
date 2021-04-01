@@ -55,7 +55,17 @@
 
 ### Editing Stories
 
+- As a logged in user, I want to be able to edit my own stories by clicking an "Edit" button associated with the story when viewing my story.
+  - When I'm on the `/stories/:id` page:
+    - I can click "Edit" to make permanent changes to the story I have posted.
+      - So that I can fix any errors or update my content in my story.
+
 ### Deleting Stories
+
+- As a logged in user, I want to be able to delete my own stories by clicking an "Delete" button associated with the story when viewing my story.
+  - When I'm on the `/stories/:id` page:
+    - I can click "Delete" to permanently delete a story I have posted.
+      - So that if I don't believe the story should have been posted, I can easily remove it.
 
 ### Clapping on Stories
 
