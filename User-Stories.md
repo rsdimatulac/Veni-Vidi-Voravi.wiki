@@ -1,4 +1,6 @@
-# Users
+# User Stories
+
+##All Things Users
 ### Register
 - As an unregistered and unauthorized user, I want to be able to register for the website, Veni Vidi Voravi, via a registration form.
   - When I'm on the `/register` page:
@@ -31,7 +33,7 @@
     - I can log out of my account and be redirected to register / sign in page. 
     - So that I can easily log out to keep my information secure.
 
-# All Things Stories 
+## All Things Stories 
 ### Creating Stories
 - As a logged in user, I want to be able to create new stories.
   - When I'm on the `/new-story` page:
@@ -79,7 +81,7 @@
       - So that if I accidentally clicked on the button, I can easily click on the button again to remove my choice.
 
 
-# All Things Comments
+## All Things Comments
 
 ### Creating Comments
 
@@ -89,8 +91,5 @@
 
 ### Deleting Comments
 
-
-
-# All Things Users
 
  
