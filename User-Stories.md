@@ -108,3 +108,13 @@
 
 
 ## User Profile
+- As a logged in user, I want to be able to view my profile information.
+  - When I'm on the `/profile/me` page:
+    - I can view my profile information (name and about section) or edit it by clicking an `edit profile` button.
+    - I can view and click on any stories I have previously written.
+
+- As a logged in user, I want to be able to view other user's profile information.
+  - When I'm on the `/profile/:id` page:
+    - I can view other users' profile information (name and about section) or follow them by clicking a `follow` button.
+    - I can view and click on any stories they have previously written. 
+
