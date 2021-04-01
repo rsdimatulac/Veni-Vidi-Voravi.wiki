@@ -106,3 +106,5 @@
       - I can click the `delete` button to permanently remove a comment I've posted. 
         - So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+
+## User Profile
