@@ -45,9 +45,9 @@
     - So that I can share my restaurant experiences with friends.
 
 ### Reading Stories
-- As a logged in user, I want to be able to view a page of trending stories.
+- As a logged in user, I want to be able to view a page of trending stories (most claps).
   - When I'm on the `/stories` page:
-    - I can view the trending stories.
+    - I can view the trending stories on the `Home` page.
       - So that I can read and interact with the stories of other Users.
 
 - As a logged in user, I want to be able to view a specific story and its associated comments and claps.
@@ -106,6 +106,15 @@
       - I can click the `delete` button to permanently remove a comment I've posted. 
         - So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+# Follows and Feed
+- As a logged in user, I want to be able to read stories, ordered by trending (most claps).
+  - When I'm on the `Home` page:
+    - I can see a page of trending stories, ordered by most claps.
+    - I can view who has created each story, and navigate to their profile page by clicking their name.
+
+- As a logged in user, I want to be able to read stories
+- As a logged in user, I want to be able to follow a user, by clicking the follow button on their user profile page. 
+- As a logged in user, other users could follow me by navigating to my profile page and clicking the follow button. 
 
 ## User Profile
 - As a logged in user, I want to be able to view my profile information.
@@ -117,4 +126,3 @@
   - When I'm on the `/profile/:id` page:
     - I can view other users' profile information (name and about section) or follow them by clicking a `follow` button.
     - I can view and click on any stories they have previously written. 
-
