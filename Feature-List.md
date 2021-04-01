@@ -33,7 +33,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## 6. User Profile
 - Logged in Users can see the navigation bar that displays `Home`, `Profile`, `Log Out`.
-- Logged in Users can see their profile information (name, a picture, about section, and a follow button). 
+- Logged in Users can see their profile information (name, about section, and a follow button). 
 - Logged in Users can see all the stories that they have created, ordered by most recent. 
 
 
