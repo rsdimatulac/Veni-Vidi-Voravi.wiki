@@ -112,10 +112,6 @@
     - I can see a page of trending stories, ordered by most claps.
     - I can view who has created each story, and navigate to their profile page by clicking their name.
 
-- As a logged in user, I want to be able to read stories
-- As a logged in user, I want to be able to follow a user, by clicking the follow button on their user profile page. 
-- As a logged in user, other users could follow me by navigating to my profile page and clicking the follow button. 
-
 ## User Profile
 - As a logged in user, I want to be able to view my profile information.
   - When I'm on the `/profile/me` page:
