@@ -1,6 +1,6 @@
 # User Stories
 
-##All Things Users
+## All Things Users
 ### Register
 - As an unregistered and unauthorized user, I want to be able to register for the website, Veni Vidi Voravi, via a registration form.
   - When I'm on the `/register` page:
