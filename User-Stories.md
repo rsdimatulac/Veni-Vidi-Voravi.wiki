@@ -33,8 +33,8 @@
 
 # All Things Stories 
 ### Creating Stories
-- As a logged in user, I want to be able to create a new story.
-  - When I'm on `/new-story` page:
+- As a logged in user, I want to be able to create new stories.
+  - When I'm on the `/new-story` page:
     - I can write and submit a new Story, displayed as a form with:
       - title / title image
       - author
@@ -43,7 +43,15 @@
     - So that I can share my restaurant experiences with friends.
 
 ### Reading Stories
-- As a logged in user, I want to be able to view/read story
+- As a logged in user, I want to be able to view a page of trending stories.
+  - When I'm on the `/stories` page:
+    - I can view the trending stories.
+      - So that I can read and interact with the stories of other Users.
+
+- As a logged in user, I want to be able to view a specific story and its associated comments and claps.
+  - When I'm on the `/stories/:id` page:
+    - I can view the content of the story, as well as the associated comments and claps.
+      - So that I can read and interact with the comments and claps of other Users, and add my own comments and claps.
 
 ### Editing Stories
 
