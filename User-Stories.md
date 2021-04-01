@@ -62,17 +62,21 @@
 
 ### Deleting Stories
 
-- As a logged in user, I want to be able to delete my own stories by clicking an "Delete" button associated with the story when viewing my story.
+- As a logged in user, I want to be able to delete my own stories by clicking a "Delete" button associated with the story when viewing my story.
   - When I'm on the `/stories/:id` page:
     - I can click "Delete" to permanently delete a story I have posted.
       - So that if I don't believe the story should have been posted, I can easily remove it.
 
 ### Clapping on Stories
 
-
-
-
-
+- As a logged in user, I want to be able to clap / unclap on stories by clicking a "Clap" or "Un-Clap" button associated with the story.
+  - When I'm on the `/stories/:id` page:
+    - I can click "Clap" to add a clap to the story.
+      - So that if I really enjoyed a story I can positively affect the rating of a story.
+    - I can click "Un-Clap" to add an unclap to the story.
+      - So that if I disliked a story I can negatively affect the rating of a story.
+    - I can click on either the "Clap" or "Un-Clap" buttons when they are already clicked to remove the respective choice on the story.
+      - So that if I accidentally clicked on the button, I can easily click on the button again to remove my choice.
 
 
 # All Things Comments
