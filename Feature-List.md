@@ -31,7 +31,13 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 - Logged in Users can clap / unclap on stories.
 - Logged out Users cannot see claps on stories, as they cannot see stories, only a landing page displaying a navigation bar that displays `Register` and `Log In`. 
 
-## 6. Production README
+## 6. User Profile
+- Logged in Users can see the navigation bar that displays `Home`, `Profile`, `Log Out`.
+- Logged in Users can see their profile information (name, a picture, about section, and a follow button). 
+- Logged in Users can see all the stories that they have created, ordered by most recent. 
+
+
+## 7. Production README
 - Brief explanation of what the app is and does.
 - How to start development environment.
 - Technologies used.
