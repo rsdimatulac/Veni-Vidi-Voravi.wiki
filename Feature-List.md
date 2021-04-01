@@ -4,7 +4,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 ## 1. New Account Creation
 - Users can register, log in, and log out.
 - Users can use a demo log in to try the site. 
-- Logged in Users are directed to their home page, which displays trending stories. 
+- Logged in Users are directed to the `Home` page, which displays trending stories. 
 - Logged out Users are directed to a landing page, displaying a navigation bar that displays `Register` and `Log In`. 
 
 ## 2. All Things Stories
@@ -24,7 +24,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## 4. Follows and Feed
 - Logged in Users can follow / unfollow other users.
-- Logged in Users will have a curated feed of trending stories on their home page.
+- Logged in Users will have a curated feed of trending stories on the `Home` page.
 - Logged out Users cannot see a user's following / followers list, only a landing page, displaying a navigation bar that displays `Register` and `Log In`. 
 
 ## 5. Claps 
@@ -62,7 +62,7 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 - Logged in Users can clap / unclap on stories' comments.
 
 ## Filtering Stories
-- Logged in Users can sort their home page by trending, most recent, most likes, or by users they follow. 
+- Logged in Users can sort the `Home` page by trending, most recent, most likes, or by users they follow. 
 
 ## Followers / Following List
 - Logged in Users can follow / unfollow other users directly from their stories or profile pages. 
