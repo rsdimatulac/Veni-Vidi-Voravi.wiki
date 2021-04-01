@@ -13,3 +13,5 @@ This web app uses the following API routes to dynamically update the page to cre
 https://github.com/jxnprince/Median/wiki/Routes-Documentation
 
 https://github.com/mike4344/Medium-clone/wiki/API-Documentation
+
+https://github.com/dupchurch93/GoodCooks/
