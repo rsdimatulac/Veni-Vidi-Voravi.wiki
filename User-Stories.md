@@ -81,17 +81,28 @@
 ## All Things Comments
 
 ### Creating Comments
+- As a logged in user, I want to be able to comment on a story.
+  - When I'm viewing a story on the `/stories/:id` page:
+    - I can view the comment submission form and comment section. 
+      - So that I can comment on a story.
 
 ### Reading Comments
+- As a logged in user, I want to be able to read comments on a story.
+  - When I'm viewing a story on the `/stories/:id` page:
+    - I can view the comment submission form and comment section.
+      - So that I can read other Users' comments on a story.
 
 ### Editing Comments
-
+- As a logged in user, I want to be able to edit my comments by clicking an `edit` button.
+  - When I'm viewing a story on the `/stories/:id` page:
+    - I can view the comment submission form and comment section.
+      - I can click the `edit` button to make permanent changes to a comment I've posted. 
+        - So that I can fix any errors or update my content in my comment.
+   
 ### Deleting Comments
+- As a logged in user, I want to be able to delete my comments by clicking a `delete` button.
+  - When I'm viewing a story on the `/stories/:id` page:
+    - I can view the comment submission form and comment section.
+      - I can click the `delete` button to permanently remove a comment I've posted. 
+        - So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-
-this is a line  
-this is another line, but i didnt' space
-sup y'all
-
-
- 
