@@ -2,12 +2,12 @@
 - This web app uses the following API routes to dynamically update the page to create a single-page app-like feel for the user for specific features.
 
 ## Users 
-- A unregistered user may:
+A unregistered user may:
 
 ### `api/users/`
    - **POST** - Submits a form with a first name, last name, email and password
 
-- A registered user may:
+A registered user may:
 
 ### `api/users/login`
    - **POST** - Submits a form with email and password
@@ -16,7 +16,7 @@
    - **PUT** - Submits a form allowing user to edit any part of their own profile
 
 ## Stories
-- A logged in user may:
+A logged in user may:
 
 ### `api/stories/`
    - **GET** - Return a list of the trending stories
@@ -40,19 +40,19 @@
 
 
 ## Comments
-- A logged in user may:
+A logged in user may:
 
 ### `api/stories/:id/comments`
    - **GET** - Returns a list of comments associated with a specific story id
    - **POST** - Submits a new comment to a story with a given id
-### `api/stories/:id/comments/:id/
+### `api/stories/:id/comments/:id/`
    - **PUT** - Edits a comment with a specific id, if the user is the owner of the comment
    - **DELETE** - Deletes a comment with a specific id, if the user is the owner of the comment
 
 ## Claps
-- A logged in user may: 
+A logged in user may: 
 
-### `api/stories/:id/claps
+### `api/stories/:id/claps`
    - **GET** - Returns the number of claps associated with a specific story id
    - **POST** - Submits a clap to a story with a given id
    - ??? PUT/DELETE for removing a clap ???
