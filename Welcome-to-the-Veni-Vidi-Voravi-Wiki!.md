@@ -1,5 +1,3 @@
-# Welcome to the Veni-Vidi-Voravi wiki!
-
 This example will be based off [Medium](https://medium.com/).
 
 _Veni Vidi Voravi_, a [Medium](https://medium.com/) clone, is a social media application that allows users to share and discover experiences from different restaurants. 
