@@ -8,3 +8,12 @@ _Veni Vidi Voravi_, a [Medium](https://medium.com/) clone, is a social media app
 
 ## [Feature List](https://github.com/rsdimatulac/Veni-Vidi-Voravi/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP.
+
+## User Stories
+List of user stories for each feature and their respective acceptance criteria.
+
+## Database Schema
+Schema of the PostgreSQL database.
+
+## API Documentation
+API routes that return JSON and that will be used by the frontEnd routes for accessing the database from the backEnd. 
