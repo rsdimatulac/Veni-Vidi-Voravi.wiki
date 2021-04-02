@@ -2,7 +2,7 @@
 
 This example will be based off [Medium](https://medium.com/).
 
-_Veni Vidi Voravi_, a [Medium](https://medium.com/), is a social media application that allows users to share and discover experiences from different restaurants. 
+_Veni Vidi Voravi_, a [Medium](https://medium.com/) clone, is a social media application that allows users to share and discover experiences from different restaurants. 
 
 **Veni Vidi Voravi** stands for _'I came, I saw, I devoured'_.
 
