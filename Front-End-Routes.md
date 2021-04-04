@@ -5,7 +5,7 @@
 ### `/welcome`
    - **GET** - Returns the landing page
 
-### `/our-story
+### `/our-story`
    - **GET** - Returns a page with the developers' stories
 
 ## Home Page
