@@ -7,7 +7,7 @@
 | firstName       | string(50)    | not null                      |
 | lastName        | string(50)    | not null                      |
 | emailAddress    | string(75)    | not null, unique              |
-| about           | text          | not null                      |
+| about           | text          |                    |
 | hashedPW        | string.binary | not null                      |
 
 - A `user` **.hasMany** `stories`
@@ -34,7 +34,7 @@
 |-----------------|---------------|-------------------------------|
 | `id`            | integer       | serial, not null, primary key |
 | userId          | integer       | not null, foreignKey          |
-| commentContent  | string(280)   | not null                      | 
+| content  | string(280)   | not null                      | 
 | storyId         | integer       | not null, foreignKey          | 
 
 - A `comment` **.belongsTo** `user`
