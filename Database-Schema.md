@@ -18,9 +18,9 @@
 | **Column Name** | **Data Type** | **Details**                   |
 |-----------------|---------------|-------------------------------|
 | `id`            | integer       | serial, not null, primary key |
-| storyTitle      | string(100)   | not null                      | 
-| imageSource     | string        | not null                      |
-| storyContent    | text          | not null                      | 
+| title      | string(100)   | not null                      | 
+| imageSrc     | string        | not null                      |
+| content    | text          | not null                      | 
 | userId          | integer       | not null, foreignKey          |
 
 - A `story` **.belongsTo** `user`
