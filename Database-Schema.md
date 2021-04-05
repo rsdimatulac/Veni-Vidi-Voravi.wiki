@@ -13,6 +13,7 @@
 - A `user` **.hasMany** `stories`
 - A `user` **.hasMany** `comments`
 - A `user` **.hasMany** `claps`
+- A `user` **.hasMany** `followedUserId`
 
 ## `Stories`
 | **Column Name** | **Data Type** | **Details**                   |
@@ -63,6 +64,7 @@
 
 - A `user` **.hasMany** `followedUserId`
 - A `followedUserId` **.hasMany** `user`
+- A `followedUserId` **.belongsTo** `user`
 - FOREIGN KEY `userId` REFERENCES `Users(id)`
 - FOREIGN KEY `followedUserId` REFERENCES `Users(id)`
 
