@@ -46,8 +46,7 @@
 |-----------------|---------------|-------------------------------|
 | `id`            | integer       | serial, not null, primary key |
 | storyId         | integer       | not null, foreignKey          |
-| userId          | integer       | not null, foreignKey          | 
-| isClapped       | boolean       | default: false                | 
+| userId          | integer       | not null, foreignKey          |  
 
 - A `clap` **.belongsTo** `user`
 - A `clap` **.belongsTo** `story`
