@@ -63,7 +63,6 @@
 | followedUserId  | integer       | not null, foreignKey          |
 
 - A `user` **.hasMany** `followedUserId`
-- A `followedUserId` **.hasMany** `user`
 - A `followedUserId` **.belongsTo** `user`
 - FOREIGN KEY `userId` REFERENCES `Users(id)`
 - FOREIGN KEY `followedUserId` REFERENCES `Users(id)`
