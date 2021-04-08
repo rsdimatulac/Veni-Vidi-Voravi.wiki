@@ -7,8 +7,9 @@
 | firstName       | string(50)    | not null                      |
 | lastName        | string(50)    | not null                      |
 | emailAddress    | string(75)    | not null, unique              |
-| about           | text          |                    |
+| about           | text          |                               |
 | hashedPW        | string.binary | not null                      |
+| profilePic        | string(255) | not null                      |
 
 - A `user` **.hasMany** `stories`
 - A `user` **.hasMany** `comments`
@@ -20,7 +21,7 @@
 |-----------------|---------------|-------------------------------|
 | `id`            | integer       | serial, not null, primary key |
 | title      | string(100)   | not null                      | 
-| imageSrc     | string        | not null                      |
+| imageSrc     | string(255)        | not null                      |
 | content    | text          | not null                      | 
 | userId          | integer       | not null, foreignKey          |
 
