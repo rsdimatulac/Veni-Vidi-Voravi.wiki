@@ -49,6 +49,12 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 # Bonus Features
 
+## Followers / Following List
+- Logged in Users can follow / unfollow other users directly from their stories or profile pages. 
+- Logged in Users can see the number of following / followers they have.
+- Logged in Users can see a list of users who are following / followers of them. 
+- Logged in Users can see the number of other Users are following / followers. 
+
 ## Topics / Categories / Tags
 - Logged in Users can navigate and search stories based off topics and categories.
 - Logged in Users can add / remove tags to their own stories, adding / removing them to the appropriate topic / category. 
@@ -63,9 +69,3 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## Filtering Stories
 - Logged in Users can sort the `Home` page by trending, most recent, most likes, or by users they follow. 
-
-## Followers / Following List
-- Logged in Users can follow / unfollow other users directly from their stories or profile pages. 
-- Logged in Users can see the number of following / followers they have.
-- Logged in Users can see a list of users who are following / followers of them. 
-- Logged in Users can see the number of other Users are following / followers. 
