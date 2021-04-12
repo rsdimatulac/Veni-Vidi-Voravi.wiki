@@ -19,7 +19,6 @@ _Veni Vidi Voravi_, a Medium clone, is a website for users to share and discover
 
 ## 3. Commenting on Stories
 - Logged in Users can post comments, or in a comment thread, on a story
-- Logged in Users can edit and delete their own comments.
 - Logged Out Users cannot see comments on stories, as they cannot see stories, only a landing page displaying a navigation bar that displays `Register` and `Log In`. 
 
 ## 4. Follows and Feed
